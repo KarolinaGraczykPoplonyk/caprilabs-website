@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>BinaBalance | Food Cravings, Snacking Habits & Mindful Eating</title>
+
+  <meta name="description" content="Discover BinaBalance, a wellbeing app for adults exploring food cravings, emotional eating and snacking habits through immersive binaural sounds, calming audio and personal progress tracking.">
+
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Capri Labs Limited">
+  <meta name="apple-itunes-app" content="app-id=6812447151">
+
+  <link rel="canonical" href="https://caprilabs.uk/binabalance.html">
+  <link rel="icon" type="image/png" href="icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Capri Labs">
+  <meta property="og:title" content="BinaBalance | A Mindful Approach to Snacking Urges">
+  <meta property="og:description" content="Explore immersive eating sounds, calming audio sessions and personal progress tracking with BinaBalance. Available on the App Store.">
+  <meta property="og:url" content="https://caprilabs.uk/binabalance.html">
+  <meta property="og:image" content="https://caprilabs.uk/icon.png">
+  <meta property="og:locale" content="en_GB">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="BinaBalance | Mindful Eating & Immersive Sound">
+  <meta name="twitter:description" content="A mindful moment for everyday snacking urges. Discover BinaBalance on the App Store.">
+  <meta name="twitter:image" content="https://caprilabs.uk/icon.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://caprilabs.uk/#binabalance",
+    "name": "BinaBalance",
+    "url": "https://caprilabs.uk/binabalance.html",
+    "image": "https://caprilabs.uk/icon.png",
+    "operatingSystem": "iOS, iPadOS",
+    "applicationCategory": "HealthApplication",
+    "description": "An adult wellbeing application exploring snacking urges and eating habits through immersive binaural sounds, calming audio sessions and personal progress tracking.",
+    "downloadUrl": "https://apps.apple.com/app/id6812447151",
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://caprilabs.uk/#organization",
+      "name": "Capri Labs Limited",
+      "url": "https://caprilabs.uk/"
+    }
+  }
+  </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #fffaf3;
+      color: #102238;
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 25px 7%;
+      background: #fffaf3;
+    }
+
+    .brand {
+      font-size: 1.2rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      align-items: center;
+      gap: 60px;
+      min-height: 650px;
+      padding: 90px 8%;
+      background: linear-gradient(
+        135deg,
+        #dcebf5,
+        #f3e8df,
+        #f5d7ad
+      );
+    }
+
+    .eyebrow {
+      font-size: 0.8rem;
+      letter-spacing: 0.14em;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: #526b7c;
+    }
+
+    h1 {
+      font-size: clamp(3rem, 6vw, 5rem);
+      line-height: 1.05;
+      letter-spacing: -0.05em;
+      margin-bottom: 25px;
+    }
+
+    .hero h2 {
+      font-size: clamp(1.4rem, 2.5vw, 2rem);
+      font-weight: 500;
+      line-height: 1.4;
+      margin-bottom: 24px;
+    }
+
+    .hero p {
+      color: #526575;
+      max-width: 620px;
+      margin-bottom: 25px;
+    }
+
+    .app-visual {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 35px;
+    }
+
+    .app-icon {
+      width: min(340px, 85%);
+      height: auto;
+      border-radius: 25%;
+      box-shadow: 0 25px 65px rgba(16, 34, 56, 0.18);
+    }
+
+    .download-button {
+      display: inline-block;
+      background: #102238;
+      color: #ffffff;
+      border-radius: 14px;
+      padding: 16px 28px;
+      font-weight: 700;
+      transition: background 0.2s ease;
+    }
+
+    .download-button:hover {
+      background: #304e65;
+    }
+
+    .price {
+      font-size: 0.85rem;
+      margin-top: 15px;
+      color: #526575;
+    }
+
+    section {
+      padding: 80px 8%;
+    }
+
+    .section-heading {
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      line-height: 1.15;
+      letter-spacing: -0.035em;
+      margin-bottom: 25px;
+    }
+
+    .intro {
+      max-width: 850px;
+      color: #526575;
+      margin-bottom: 20px;
+    }
+
+    .white-section {
+      background: #ffffff;
+    }
+
+    .soft-section {
+      background: #f3e8df;
+    }
+
+    .blue-section {
+      background: #e4eef4;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 35px;
+    }
+
+    .card {
+      padding: 30px;
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.75);
+      border: 1px solid rgba(16, 34, 56, 0.1);
+    }
+
+    .card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #526575;
+      font-size: 0.95rem;
+    }
+
+    .step-number {
+      display: inline-block;
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #52788b;
+      margin-bottom: 15px;
+    }
+
+    .faq {
+      max-width: 950px;
+      margin-top: 30px;
+    }
+
+    details {
+      border-bottom: 1px solid rgba(16, 34, 56, 0.15);
+      padding: 22px 0;
+    }
+
+    summary {
+      font-size: 1.1rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    details p {
+      margin-top: 15px;
+      color: #526575;
+    }
+
+    .disclaimer {
+      max-width: 950px;
+      font-size: 0.95rem;
+      color: #526575;
+    }
+
+    .final-cta {
+      text-align: center;
+      background: linear-gradient(
+        135deg,
+        #dcebf5,
+        #f5d7ad
+      );
+    }
+
+    .final-cta p {
+      max-width: 650px;
+      margin: 0 auto 25px;
+    }
+
+    footer {
+      background: #102238;
+      color: #d6e0e8;
+      padding: 35px 7%;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 25px;
+      font-size: 0.85rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+
+    a:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid #52788b;
+      outline-offset: 5px;
+    }
+
+    @media (max-width: 850px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 60px 7%;
+        gap: 30px;
+      }
+
+      .app-visual {
+        grid-row: 1;
+        padding: 15px;
+      }
+
+      .app-icon {
+        width: min(240px, 75%);
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 60px 7%;
+      }
+
+      .nav-links {
+        gap: 16px;
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav aria-label="Main navigation">
+    <a class="brand" href="/">CAPRI LABS</a>
+
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#faq">FAQ</a>
+      <a href="/#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <header class="hero">
+
+      <div>
+        <p class="eyebrow">
+          AVAILABLE NOW ON THE APP STORE
+        </p>
+
+        <h1>BinaBalance</h1>
+
+        <h2>
+          A mindful moment for everyday snacking urges.
+        </h2>
+
+        <p>
+          Explore a different approach to food cravings,
+          emotional eating and habitual snacking through
+          immersive sound, calming audio experiences
+          and personal reflection.
+        </p>
+
+        <a class="download-button"
+           href="https://apps.apple.com/app/id6812447151"
+           target="_blank"
+           rel="noopener noreferrer">
+          Download on the App Store
+        </a>
+
+        <p class="price">
+          7-day free trial · £6.99/year in the UK ·
+          Cancel anytime · Adults 18+
+        </p>
+      </div>
+
+      <div class="app-visual">
+        <img
+          class="app-icon"
+          src="icon.png"
+          alt="BinaBalance wellbeing app icon"
+          width="340"
+          height="340">
+      </div>
+
+    </header>
+
+    <section class="white-section">
+
+      <h2 class="section-heading">
+        Understanding your snacking habits
+      </h2>
+
+      <p class="intro">
+        The urge to snack is not always connected to
+        physical hunger. Stress, boredom, emotions and
+        everyday routines can also influence eating habits.
+      </p>
+
+      <p class="intro">
+        BinaBalance offers adults a dedicated space to
+        pause, explore immersive audio and reflect on
+        their experiences. Its purpose is to encourage
+        greater awareness of everyday snacking patterns
+        without judgement or restrictive eating rules.
+      </p>
+
+    </section>
+
+    <section class="soft-section">
+
+      <h2 class="section-heading">
+        Discover a different sound experience
+      </h2>
+
+      <div class="grid">
+
+        <article class="card">
+          <h3>Immersive Eating Sounds</h3>
+          <p>
+            Explore binaural audio experiences featuring
+            familiar eating sounds, including apples,
+            popcorn, cereal and crisps.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Calming Audio Sessions</h3>
+          <p>
+            Take a moment for yourself with soothing
+            natural sounds, including rain, waves and
+            flowing water.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Personal Progress Tracking</h3>
+          <p>
+            Record how you feel before and after each
+            session and explore your personal patterns
+            over time.
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+
+    <section class="white-section" id="how-it-works">
+
+      <h2 class="section-heading">
+        How does BinaBalance work?
+      </h2>
+
+      <p class="intro">
+        A simple, personalised audio experience designed
+        around reflection and everyday wellbeing.
+      </p>
+
+      <div class="grid">
+
+        <article class="card">
+          <span class="step-number">01</span>
+          <h3>Reflect</h3>
+          <p>
+            Record the intensity of your snacking urge
+            and consider what may be driving it.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="step-number">02</span>
+          <h3>Listen</h3>
+          <p>
+            Choose an immersive eating sound or calming
+            audio experience and select your preferred
+            session duration.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="step-number">03</span>
+          <h3>Discover</h3>
+          <p>
+            Reflect on your experience after the session
+            and explore your recorded progress over time.
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+
+    <section class="blue-section">
+
+      <h2 class="section-heading">
+        Where sound meets digital wellbeing
+      </h2>
+
+      <p class="intro">
+        BinaBalance is an original digital product developed
+        by Capri Labs Limited, an independent UK technology
+        company.
+      </p>
+
+      <p class="intro">
+        The concept is inspired by research into sensory
+        processing, attention, habituation and eating
+        behaviour. It explores the relationship between
+        immersive sound and the way everyday eating-related
+        experiences are perceived.
+      </p>
+
+      <p class="intro">
+        BinaBalance received first prize in a university
+        business pitch competition at Anglia Ruskin University.
+        The award recognised the business concept and does
+        not constitute clinical validation of the application.
+      </p>
+
+    </section>
+
+    <section class="white-section" id="faq">
+
+      <h2 class="section-heading">
+        Frequently asked questions
+      </h2>
+
+      <div class="faq">
+
+        <details>
+          <summary>What is BinaBalance?</summary>
+          <p>
+            BinaBalance is an adult wellbeing app that
+            combines immersive eating sounds, calming
+            audio sessions and personal progress tracking
+            to encourage awareness of snacking habits.
+          </p>
+        </details>
+
+        <details>
+          <summary>
+            Can I use BinaBalance during food cravings?
+          </summary>
+          <p>
+            BinaBalance offers audio experiences and
+            reflection tools for moments associated with
+            non-hunger snacking urges, including stress,
+            boredom and habit. Individual experiences vary.
+            The app is not intended to suppress physical hunger.
+          </p>
+        </details>
+
+        <details>
+          <summary>Is BinaBalance a weight loss app?</summary>
+          <p>
+            No. BinaBalance is a general wellbeing tool.
+            It does not count calories, prescribe diets
+            or promise weight loss. Its focus is personal
+            awareness and reflection on snacking habits.
+          </p>
+        </details>
+
+        <details>
+          <summary>What are binaural eating sounds?</summary>
+          <p>
+            Binaural audio creates an immersive listening
+            experience using spatial sound. BinaBalance
+            includes recordings of familiar eating sounds
+            alongside calming natural audio.
+          </p>
+        </details>
+
+        <details>
+          <summary>How much does BinaBalance cost?</summary>
+          <p>
+            BinaBalance offers a 7-day free trial for
+            eligible subscribers, followed by an annual
+            subscription of £6.99 in the United Kingdom.
+            Prices may vary by country. Subscriptions
+            automatically renew unless cancelled through
+            your Apple Account subscription settings.
+          </p>
+        </details>
+
+        <details>
+          <summary>Where can I download BinaBalance?</summary>
+          <p>
+            BinaBalance is available for compatible
+            iPhone and iPad devices through the Apple
+            App Store.
+          </p>
+        </details>
+
+        <details>
+          <summary>Who can use BinaBalance?</summary>
+          <p>
+            BinaBalance is intended for adults aged 18
+            and over. It is not designed for children or
+            as a treatment for eating disorders.
+          </p>
+        </details>
+
+        <details>
+          <summary>Who developed BinaBalance?</summary>
+          <p>
+            BinaBalance was developed by Capri Labs Limited,
+            an independent digital product company based
+            in the United Kingdom.
+          </p>
+        </details>
+
+      </div>
+
+    </section>
+
+    <section class="soft-section">
+
+      <h2 class="section-heading">
+        Important wellbeing information
+      </h2>
+
+      <p class="disclaimer">
+        BinaBalance is a general wellbeing application
+        for adults aged 18 and over. It is not a medical
+        device, medical treatment, nutritional programme
+        or substitute for professional healthcare advice.
+        It is not intended to replace meals, encourage
+        restrictive eating or suppress physical hunger.
+        Individual responses to audio experiences may vary.
+        If you experience persistent concerns about eating
+        habits or your relationship with food, seek advice
+        from a qualified healthcare professional.
+      </p>
+
+    </section>
+
+    <section class="final-cta">
+
+      <h2 class="section-heading">
+        Discover BinaBalance today
+      </h2>
+
+      <p>
+        Listen. Reflect. Explore your everyday habits
+        through a different kind of digital wellbeing
+        experience.
+      </p>
+
+      <a class="download-button"
+         href="https://apps.apple.com/app/id6812447151"
+         target="_blank"
+         rel="noopener noreferrer">
+        Download on the App Store
+      </a>
+
+      <p class="price">
+        Available for compatible iPhone and iPad devices.
+      </p>
+
+    </section>
+
+  </main>
+
+  <footer>
+
+    <div>
+      &copy; 2026 Capri Labs Limited. All rights reserved.
+    </div>
+
+    <div class="footer-links">
+      <a href="/">Capri Labs</a>
+      <a href="/privacy-policy.html">Privacy Policy</a>
+      <a href="/#contact">Contact &amp; Support</a>
+    </div>
+
+  </footer>
+
+</body>
+</html>
